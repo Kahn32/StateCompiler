@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+build/
+dist/
+
+data/raw/
+data/cache/
+data/self_study/
+
+# private notes, kept local
+CLAUDE_CODE_HANDOFF.md
+email.md
+x_thread.md
+
+# large or regenerable run files
+*.pt
+*.safetensors
+results/**/checkpoint.json
+.ruff_cache/
+paper/*.aux
+paper/*.log
+paper/*.out
+results/logs/llama_server.log
+
+# stale pre-results draft, and the uploaded Kaggle data copy
+paper/
+kaggle/bundle/

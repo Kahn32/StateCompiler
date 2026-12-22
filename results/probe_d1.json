@@ -1,0 +1,916 @@
+{
+  "status": "ok",
+  "python": "3.11.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "model_id": "LiquidAI/d1-2B",
+  "revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+  "torch": "2.15.0",
+  "transformers": "5.19.0",
+  "device": "mps:0",
+  "dtype": "torch.bfloat16",
+  "attention": "set",
+  "set_size": 16,
+  "calibration": {
+    "temperatures": {},
+    "default": 1.337398453966105,
+    "counts": {},
+    "tables": {
+      "found:text": [
+        [
+          0.005682162615729877,
+          0.0
+        ],
+        [
+          0.020574209407310595,
+          0.011363636363636364
+        ],
+        [
+          0.05274184431288053,
+          0.022727272727272728
+        ],
+        [
+          0.12593568082560191,
+          0.11363636363636363
+        ],
+        [
+          0.2609023091129281,
+          0.25
+        ],
+        [
+          0.45711776140061294,
+          0.42045454545454547
+        ],
+        [
+          0.6460263153368776,
+          0.5568181818181818
+        ],
+        [
+          0.7728411636569283,
+          0.7727272727272727
+        ],
+        [
+          0.852111120115627,
+          0.8522727272727273
+        ],
+        [
+          0.9055508368394591,
+          0.9204545454545454
+        ],
+        [
+          0.9416752389886163,
+          0.9318181818181818
+        ],
+        [
+          0.9675597308034246,
+          0.9772727272727273
+        ],
+        [
+          0.9927885918454691,
+          0.9924242424242424
+        ],
+        [
+          0.9997205003886156,
+          1.0
+        ]
+      ],
+      "found:number": [
+        [
+          0.01582507598356401,
+          0.0
+        ],
+        [
+          0.1465578345315797,
+          0.2857142857142857
+        ],
+        [
+          0.29448616611106054,
+          0.5
+        ],
+        [
+          0.6300800165959767,
+          0.7142857142857143
+        ],
+        [
+          0.9313231366021293,
+          0.9285714285714286
+        ],
+        [
+          0.9951998972501911,
+          1.0
+        ]
+      ],
+      "found:date": [
+        [
+          0.008417200646363199,
+          0.0
+        ],
+        [
+          0.5494083234419426,
+          0.5
+        ],
+        [
+          0.9654906044403712,
+          0.9166666666666666
+        ],
+        [
+          0.9966836659113566,
+          1.0
+        ]
+      ],
+      "found:box": [
+        [
+          0.0010319100776659475,
+          0.0027472527472527475
+        ],
+        [
+          0.0162678323005357,
+          0.11235955056179775
+        ],
+        [
+          0.1641463061831407,
+          0.4157303370786517
+        ],
+        [
+          0.6041711138630492,
+          0.8541666666666666
+        ],
+        [
+          0.8735690557675277,
+          0.978021978021978
+        ],
+        [
+          0.9579824398960495,
+          0.9887640449438202
+        ],
+        [
+          0.9952215192477699,
+          1.0
+        ]
+      ],
+      "box": [
+        [
+          0.08177083333333333,
+          0.18333333333333332
+        ],
+        [
+          0.35257161458333336,
+          0.4
+        ],
+        [
+          0.5962035123966942,
+          0.6694214876033058
+        ],
+        [
+          0.7902631915983607,
+          0.7786885245901639
+        ],
+        [
+          0.8755763319672131,
+          0.8688524590163934
+        ],
+        [
+          0.9086263020833333,
+          0.9
+        ],
+        [
+          0.9435433650362319,
+          0.9492753623188406
+        ],
+        [
+          0.9652183219178082,
+          0.9726027397260274
+        ],
+        [
+          0.9831365659916201,
+          0.9888268156424581
+        ],
+        [
+          0.9948308270676691,
+          1.0
+        ]
+      ],
+      "estimate": [
+        [
+          0.030000000000000002,
+          0.22420634920634921
+        ],
+        [
+          0.09,
+          0.28869047619047616
+        ],
+        [
+          0.15000000000000002,
+          0.3551587301587302
+        ],
+        [
+          0.21000000000000002,
+          0.4007936507936508
+        ],
+        [
+          0.27,
+          0.4603174603174603
+        ],
+        [
+          0.32999999999999996,
+          0.5238095238095238
+        ],
+        [
+          0.39,
+          0.5922619047619048
+        ],
+        [
+          0.44999999999999996,
+          0.6448412698412699
+        ],
+        [
+          0.51,
+          0.7033730158730159
+        ],
+        [
+          0.57,
+          0.7579365079365079
+        ],
+        [
+          0.63,
+          0.7986111111111112
+        ],
+        [
+          0.69,
+          0.8452380952380952
+        ],
+        [
+          0.75,
+          0.8869047619047619
+        ],
+        [
+          0.81,
+          0.9246031746031746
+        ],
+        [
+          0.87,
+          0.9523809523809523
+        ],
+        [
+          0.93,
+          0.9751984126984127
+        ],
+        [
+          0.9799999999999999,
+          0.9940476190476191
+        ]
+      ],
+      "multiple": [
+        [
+          0.0016627926872626571,
+          0.0
+        ],
+        [
+          0.008286236297705318,
+          0.0024813895781637717
+        ],
+        [
+          0.013284336191710702,
+          0.0049504950495049506
+        ],
+        [
+          0.017877624036637375,
+          0.015
+        ],
+        [
+          0.023793328700436385,
+          0.018518518518518517
+        ],
+        [
+          0.03199311782995977,
+          0.03398058252427184
+        ],
+        [
+          0.04889508202323689,
+          0.05459057071960298
+        ],
+        [
+          0.07631002315865278,
+          0.07407407407407407
+        ],
+        [
+          0.10610537429711313,
+          0.1262135922330097
+        ],
+        [
+          0.1516745984883731,
+          0.15865384615384615
+        ],
+        [
+          0.2304679394076778,
+          0.21393034825870647
+        ],
+        [
+          0.374861408323991,
+          0.3417085427135678
+        ],
+        [
+          0.6689872755703948,
+          0.7
+        ],
+        [
+          0.976994335126831,
+          0.9690721649484536
+        ]
+      ],
+      "found:boxes": [
+        [
+          0.0022886859880368398,
+          0.0
+        ],
+        [
+          0.11311487904813239,
+          0.0891089108910891
+        ],
+        [
+          0.39857997008840157,
+          0.3786407766990291
+        ],
+        [
+          0.8182158553298949,
+          0.8514851485148515
+        ],
+        [
+          0.980104905128495,
+          0.9702970297029703
+        ],
+        [
+          0.9981022046260327,
+          1.0
+        ]
+      ],
+      "boxes": [
+        [
+          0.00048828125,
+          0.0
+        ],
+        [
+          0.008246527777777778,
+          0.05555555555555555
+        ],
+        [
+          0.0777587890625,
+          0.3125
+        ],
+        [
+          0.20135498046875,
+          0.46875
+        ],
+        [
+          0.3692626953125,
+          0.5625
+        ],
+        [
+          0.50830078125,
+          0.625
+        ],
+        [
+          0.5980224609375,
+          0.6875
+        ],
+        [
+          0.6732177734375,
+          0.8125
+        ],
+        [
+          0.8321126302083334,
+          0.9375
+        ],
+        [
+          0.9644757699275363,
+          0.9710144927536232
+        ],
+        [
+          0.9945746527777778,
+          1.0
+        ]
+      ]
+    }
+  },
+  "source_audit": {
+    "prefix_builder": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/runner.py",
+      "first_line": 144,
+      "source": "    def _prefix(self, state: Any, media: Sequence[Media]) -> tuple[str, list[dict]]:\n        \"\"\"`prompt.prefix_text` headed by `media`'s markup, and their processor outputs.\"\"\"\n        markup, parts = self.media.encode(media) if media else (\"\", [])\n        return prefix_text(self.tokenizer, state, self.bos, self.state_style, self.system, markup), parts\n"
+    },
+    "sequence_builder": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/runner.py",
+      "first_line": 155,
+      "source": "    def _sequences(self, requests: Sequence[tuple[Any, list[Question], Sequence[Media]]], *,\n                   position_maps=None, set_size: int | None = None) -> list[tuple]:\n        \"\"\"Every request's sequences, `(request, first question, ids, state length, each token's question or None,\n        answer slots, media inputs)`: under `set` up to `set_size` questions after their state (`attention.pack_set`),\n        else one whole prompt a question. A request's media head its state, a spoken question's clip sits in its\n        suffix, each as its processor expands it, so the text is the sequence. `position_maps` gets each read's state\n        positions; `set_size`, this call's group size (the engine's by default).\"\"\"\n        seqs = []\n        for i, (state, qs, media) in enumerate(requests):\n            media = media_list(media)\n            if any(isinstance(q, (Box, Boxes)) for q in qs) and (n := sum(m.type == \"image\" for m in media)) != 1:\n                raise ValueError(f\"a box or boxes question reads exactly one picture in `media`; this request has {n}\")\n            prefix, state_parts = self._prefix(state, media)\n            suffixes, offsets, voices = self._suffixes(qs)\n            step = (self.set_size if set_size is None else set_size) if self.attention == \"set\" else 1\n            for k in range(0, len(qs), step):\n                text = prefix + suffixes[k]\n                encoded = None\n                if position_maps is not None and any(isinstance(q, Read) for q in qs[k:k + step]):\n                    encoded = self.tokenizer(text, add_special_tokens=False, return_offsets_mapping=True)\n                ids = self.tokenizer.encode(text, add_special_tokens=False) if encoded is None else encoded[\"input_ids\"]\n                if self.attention == \"set\":\n                    ids, state_len, question, ends = pack_set(self.tokenizer, prefix, suffixes[k:k + step],\n                                                              question_header(self.tokenizer, state),\n                                                              offsets[k:k + step], first_ids=ids)\n                else:\n                    state_len, question = both_ways(self.attention, self.tokenizer, ids, suffixes[k]), None\n                    ends = [[len(ids) - 1 + offset for offset in offsets[k]]]\n                parts = state_parts + [part for own in voices[k:k + step] for part in own]\n                inputs = self.media.inputs(parts, ids) if parts else {}\n                if encoded is not None:\n                    position_maps[len(seqs)] = state_positions(self.tokenizer, state, prefix, text, self.state_style,\n                                                               encoded=encoded)\n                seqs.append((i, k, ids, state_len, question, ends, inputs))\n        return seqs\n"
+    },
+    "answer_slot_forward": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/runner.py",
+      "first_line": 351,
+      "source": "    def _slot_logits(self, seqs: list[tuple], batch: list[int], slots: list[tuple], pointer: dict | None):\n        \"\"\"A batch's code slots' log-probabilities over the vocabulary, and its read slots' position logits\n        (`slots.slot_logits`), in one forward (`_rows`).\"\"\"\n        ids, lengths, media = self._rows(seqs, batch)\n        width = ids.shape[1]\n        mask = (torch.arange(width, device=self.device) < torch.tensor(lengths, device=self.device)[:, None]).long()\n        state = None if self.attention == \"causal\" else torch.tensor([seqs[b][3] for b in batch])\n        question = None if self.attention != \"set\" else torch.tensor(\n            [seqs[b][4] + [-1] * (width - len(seqs[b][4])) for b in batch])\n        rows = slot_logits(self.model, ids, mask, torch.tensor([s[3] for s in slots]), state, question,\n                           torch.tensor([s[0] for s in slots]), pointer=pointer, **self._on_device(media))\n        codes = rows.codes.float()\n        return codes - torch.logsumexp(codes, dim=-1, keepdim=True), rows.positions\n"
+    },
+    "question_packing": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/attention.py",
+      "first_line": 100,
+      "source": "def pack_set(tokenizer, prefix: str, suffixes: list[str],\n             header: str = \"\", slot_offsets: list[list[int]] | None = None,\n             first_ids: list[int] | None = None,\n             ) -> tuple[list[int], int, list[int], list[list[int]]]:\n    \"\"\"`set`'s sequence for one state, in any prompt layout: `prefix` (the state, ending with the question\n    `header`) and the first question tokenized as its lone prompt is, so one question is exactly its `prompt`\n    row; each further question its own group, `header` then its suffix. Returns the ids, the state's length, each\n    token's question (1..N, -1 on the state) and each question's answer positions. `slot_offsets` names slots\n    relative to its suffix's last token (0); without it, each question has that one slot.\"\"\"\n    if not suffixes:\n        raise ValueError(\"a question set cannot be empty\")\n    offsets = [[0] for _ in suffixes] if slot_offsets is None else slot_offsets\n    if len(offsets) != len(suffixes):\n        raise ValueError(\"one slot layout is required per question\")\n\n    def positions(k: int, length: int, end: int) -> list[int]:\n        own = offsets[k]\n        if (not own or own != sorted(set(own)) or own[-1] != 0\n                or any(isinstance(o, bool) or not isinstance(o, int) or not -length < o <= 0 for o in own)):\n            raise ValueError(\"slots must be increasing positions inside their question, ending at its last token\")\n        return [end + o for o in own]\n\n    ids = tokenizer.encode(prefix + suffixes[0], add_special_tokens=False) if first_ids is None else list(first_ids)\n    state = state_length(tokenizer, ids, suffixes[0])\n    question = [-1] * state + [1] * (len(ids) - state)\n    ends = [positions(0, len(ids) - state, len(ids) - 1)]\n    for k, suffix in enumerate(suffixes[1:], 2):\n        own = tokenizer.encode(header + suffix, add_special_tokens=False)\n        ids, question = ids + own, question + [k] * len(own)\n        ends.append(positions(k - 1, len(own), len(ids) - 1))\n    return ids, state, question, ends\n"
+    },
+    "question_isolation_mask": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/attention.py",
+      "first_line": 211,
+      "source": "    def rows(self, start: int, width: int, device) -> torch.Tensor:\n        \"\"\"Which keys queries `start` to `start + width` see, [B, 1, width, T].\"\"\"\n        q = torch.arange(start, start + width, device=device)[None, :, None]\n        kv = torch.arange(self.real.shape[1], device=device)[None, None, :]\n        s = self.state.to(device)[:, None, None]\n        if self.question is None:  # causal, and the state both ways\n            m = (kv <= q) | ((q < s) & (kv < s))\n        else:  # the state sees every token and every token the state; a question token its own question\n            g = self.question.to(device)\n            m = (q < s) | (kv < s) | (g[:, start:start + width, None] == g[:, None, :])\n        return (m & self.real.to(device)[:, None, :])[:, None]\n"
+    },
+    "mask_application": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/attention.py",
+      "first_line": 223,
+      "source": "    def attend(self, q: Tensor, k: Tensor, v: Tensor, scale: float, window: int | None = None) -> Tensor:\n        \"\"\"Attention under this mask; q [B, H, T, D], k and v [B, Hkv, T, D]. On the flash kernels, no mask: the\n        states over their keys in one varlen call, the questions over their state and themselves in another. Off\n        them (CPU, fp32), `CHUNK` masked queries at a time. A sliding layer's `window`: causal within it, as every\n        mode keeps it (right-padded rows: a pad never reaches a real token).\"\"\"\n        if window is not None:\n            return causal_attention(q, k, v, window, scale)\n        b, h, t, d = q.shape\n        if not _fused(q):\n            starts = range(0, t, CHUNK) if t > CHUNK else (0,)  # a range over t would compile a graph per length\n            return torch.cat([F.scaled_dot_product_attention(q[:, :, s:s + CHUNK], k, v, scale=scale, enable_gqa=True,\n                                                             attn_mask=self.rows(s, min(CHUNK, t - s), q.device))\n                              for s in starts], dim=2)\n        if q.device not in self._calls:  # a model over GPUs: once on each\n            self._calls[q.device] = self._plan(q.device)\n        if self._calls[q.device] is None:  # every row reads all of itself, unpadded: plain attention\n            return F.scaled_dot_product_attention(q, k, v, scale=scale, enable_gqa=True)\n        flat = [x.transpose(1, 2).reshape(b * t, x.shape[1], d) for x in (q, k, v)]\n        out = flat[0].new_zeros(b * t, h, d)\n        varlen = torch.ops.d1.varlen if torch.compiler.is_compiling() else _varlen\n        for qi, cu_q, ki, cu_k, longest, causal in self._calls[q.device]:\n            attended = varlen(flat[0][qi], flat[1][ki], flat[2][ki], cu_q, cu_k, longest, causal, scale)[0]\n            out = out.index_copy(0, qi, attended)\n        return out.view(b, t, h, d).transpose(1, 2)\n"
+    },
+    "option_readout": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/prompt.py",
+      "first_line": 377,
+      "source": "def readouts(tokenizer, qs: Sequence[Question], logz, calibrations: Sequence) -> list[list[float]]:\n    \"\"\"`readout` for each row of `logz` ([slots, vocabulary], a torch tensor) and its question, as one gather for\n    the rows sharing a readout table (a box's edges) and one transfer for all.\"\"\"\n    import torch\n\n    tables = [readout_table(tokenizer, q) for q in qs]\n    shared: dict[int, list[int]] = {}\n    for j, table in enumerate(tables):\n        shared.setdefault(id(table), []).append(j)\n    picked = [logz[rows][:, torch.from_numpy(tables[rows[0]][2]).to(logz.device)] for rows in shared.values()]\n    host = torch.cat([p.flatten() for p in picked]).cpu().numpy() if picked else None\n    out, at = [None] * len(qs), 0\n    for rows, part in zip(shared.values(), picked):\n        values = host[at:at + part.numel()].reshape(part.shape)\n        at += part.numel()\n        scores = values[:, tables[rows[0]][1]].max(-1).astype(np.float64)\n        scores /= np.array([1.0 if calibrations[j] is None else calibrations[j].temperature(qs[j]) for j in rows])[:, None]\n        exps = np.exp(scores - scores.max(-1, keepdims=True))  # the softmax of `probabilities`, a block at once\n        for j, p in zip(rows, (exps / exps.sum(-1, keepdims=True)).tolist()):\n            out[j] = p\n    return out\n"
+    },
+    "option_codes": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/prompt.py",
+      "first_line": 336,
+      "source": "def readout_ids(tokenizer, q: Question) -> list[list[int]]:\n    \"\"\"Token ids to score, one group per option, max-pooled: the answer is a softmax over these and\n    nothing else.\"\"\"\n    if isinstance(q, Estimate):\n        return readout_ids(tokenizer, question_slots(q, tokenizer)[0])\n    if isinstance(q, Number):\n        return [list(group) for group in number_ids(tokenizer, q.grid, q.scale)]\n    if isinstance(q, (Read, Position)):\n        raise ValueError(\"a pointer reads state positions, not vocabulary codes\")\n    if isinstance(q, Choice) and q.multiple:\n        raise ValueError(\"a multiple choice reads one yes/no distribution per option\")\n    if isinstance(q, Noul):\n        yes, no = _ids(tokenizer, YES_FORMS), _ids(tokenizer, NO_FORMS)\n        if not yes or not no:\n            raise RuntimeError(\"tokenizer has no single-token yes/no\")\n        return [yes, no]\n    if isinstance(q, Score):\n        groups = [_ids(tokenizer, [str(i)]) for i in range(len(q.criteria))]\n        if any(not g for g in groups):\n            raise RuntimeError(f\"score with {len(q.criteria)} levels needs single-token digits; the primitive is defined \"\n                               \"for 2 to 10\")\n        return groups\n    groups = []\n    for code, tid in aliases(tokenizer, list(q.criteria.keys())):\n        extra = _ids(tokenizer, [f\" {code}\"])\n        groups.append([tid] + [i for i in extra if i != tid])\n    if not groups:\n        raise RuntimeError(\"choice with no options\")\n    return groups\n"
+    },
+    "temperature_lookup": {
+      "file": "/Users/kahn/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/calibration.py",
+      "first_line": 60,
+      "source": "    def temperature(self, q: Question) -> float:\n        return self.temperatures.get(question_bucket(q), self.default)\n"
+    }
+  },
+  "state": "Kahn lives in Brampton. His favourite colour is blue. He plans to visit Montreal on July 12.",
+  "rendered_prefix": "<|startoftext|><|im_start|>user\nKahn lives in Brampton. His favourite colour is blue. He plans to visit Montreal on July 12.\n\n\nQUESTION:\n",
+  "trace": {
+    "batches": [
+      {
+        "sequences": [
+          {
+            "request": 0,
+            "first_question": 0,
+            "token_ids": [
+              124894,
+              124899,
+              5922,
+              207,
+              51,
+              6570,
+              5108,
+              296,
+              2141,
+              35966,
+              22,
+              3601,
+              30858,
+              11783,
+              355,
+              6542,
+              22,
+              904,
+              7350,
+              310,
+              4588,
+              27338,
+              383,
+              4604,
+              229,
+              873,
+              64673,
+              63509,
+              833,
+              14589,
+              1676,
+              483,
+              6570,
+              3737,
+              64929,
+              13314,
+              833,
+              41,
+              2141,
+              35966,
+              207,
+              42,
+              16299,
+              207,
+              43,
+              36038,
+              207,
+              44,
+              28128,
+              8,
+              57922,
+              415,
+              278,
+              7331,
+              4713,
+              1049,
+              22,
+              124900,
+              207,
+              124899,
+              63514,
+              207,
+              124901,
+              124902,
+              63509,
+              833,
+              2992,
+              355,
+              483,
+              6570,
+              589,
+              30858,
+              11783,
+              64929,
+              13314,
+              833,
+              41,
+              4647,
+              207,
+              42,
+              6440,
+              207,
+              43,
+              10900,
+              207,
+              44,
+              23514,
+              8,
+              57922,
+              415,
+              278,
+              7331,
+              4713,
+              1049,
+              22,
+              124900,
+              207,
+              124899,
+              63514,
+              207,
+              124901,
+              124902,
+              63509,
+              833,
+              3952,
+              1676,
+              483,
+              6570,
+              2483,
+              310,
+              4588,
+              27338,
+              64929,
+              13314,
+              833,
+              41,
+              4462,
+              229,
+              873,
+              207,
+              42,
+              4604,
+              229,
+              873,
+              207,
+              43,
+              4604,
+              229,
+              1696,
+              207,
+              44,
+              3552,
+              229,
+              873,
+              8,
+              57922,
+              415,
+              278,
+              7331,
+              4713,
+              1049,
+              22,
+              124900,
+              207,
+              124899,
+              63514,
+              207,
+              124901,
+              124902
+            ],
+            "state_prefix_end": 29,
+            "question_groups": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "answer_positions": [
+              [
+                63
+              ],
+              [
+                101
+              ],
+              [
+                148
+              ]
+            ]
+          }
+        ],
+        "slots": [
+          {
+            "row": 0,
+            "question": [
+              0,
+              0
+            ],
+            "position": 63
+          },
+          {
+            "row": 0,
+            "question": [
+              0,
+              1
+            ],
+            "position": 101
+          },
+          {
+            "row": 0,
+            "question": [
+              0,
+              2
+            ],
+            "position": 148
+          }
+        ],
+        "forward_seconds": 1.2460015420001582
+      }
+    ],
+    "input_tokens": 149
+  },
+  "forward_batches": 1,
+  "answers": [
+    {
+      "question": "Where does Kahn live?",
+      "distribution": {
+        "pre_temperature": {
+          "A": 0.9992263299445766,
+          "B": 0.0007096249481837729,
+          "C": 4.2616290593401596e-05,
+          "D": 2.142881664634829e-05
+        },
+        "post_temperature": {
+          "A": 0.9947419892673247,
+          "B": 0.004399588773925169,
+          "C": 0.0005371637350394553,
+          "D": 0.0003212582237105752
+        },
+        "temperature": 1.337398453966105
+      },
+      "choice": "A",
+      "expected_choice": "A"
+    },
+    {
+      "question": "What is Kahn's favourite colour?",
+      "distribution": {
+        "pre_temperature": {
+          "A": 1.7230334991534088e-05,
+          "B": 3.535435186519603e-05,
+          "C": 0.99991093869368,
+          "D": 3.647661946331962e-05
+        },
+        "post_temperature": {
+          "A": 0.00027389093970027934,
+          "B": 0.00046878956397978513,
+          "C": 0.9987774470955273,
+          "D": 0.00047987240079268225
+        },
+        "temperature": 1.337398453966105
+      },
+      "choice": "C",
+      "expected_choice": "C"
+    },
+    {
+      "question": "When does Kahn plan to visit Montreal?",
+      "distribution": {
+        "pre_temperature": {
+          "A": 1.1842772492544959e-05,
+          "B": 0.9999572082169547,
+          "C": 1.8342444856284508e-05,
+          "D": 1.2606565696538957e-05
+        },
+        "post_temperature": {
+          "A": 0.00020702650445529724,
+          "B": 0.9992889011816525,
+          "C": 0.0002871413105751085,
+          "D": 0.0002169310033170752
+        },
+        "temperature": 1.337398453966105
+      },
+      "choice": "B",
+      "expected_choice": "B"
+    }
+  ],
+  "mask_check": {
+    "allowed": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    ],
+    "state_sees_questions": true,
+    "question_one_directly_sees_question_two": false,
+    "question_two_directly_sees_question_one": false
+  },
+  "state_prefix_span_convention": "Zero-based half-open [0, state_prefix_end), including prompt markup."
+}

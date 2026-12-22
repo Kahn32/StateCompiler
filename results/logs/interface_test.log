@@ -1,0 +1,253 @@
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 8115.62it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+separator 0, question 1/50
+separator 0, question 2/50
+separator 0, question 3/50
+separator 0, question 4/50
+separator 0, question 5/50
+separator 0, question 6/50
+separator 0, question 7/50
+separator 0, question 8/50
+separator 0, question 9/50
+separator 0, question 10/50
+separator 0, question 11/50
+separator 0, question 12/50
+separator 0, question 13/50
+separator 0, question 14/50
+separator 0, question 15/50
+separator 0, question 16/50
+separator 0, question 17/50
+separator 0, question 18/50
+separator 0, question 19/50
+separator 0, question 20/50
+separator 0, question 21/50
+separator 0, question 22/50
+separator 0, question 23/50
+separator 0, question 24/50
+separator 0, question 25/50
+separator 0, question 26/50
+separator 0, question 27/50
+separator 0, question 28/50
+separator 0, question 29/50
+separator 0, question 30/50
+separator 0, question 31/50
+separator 0, question 32/50
+separator 0, question 33/50
+separator 0, question 34/50
+separator 0, question 35/50
+separator 0, question 36/50
+separator 0, question 37/50
+separator 0, question 38/50
+separator 0, question 39/50
+separator 0, question 40/50
+separator 0, question 41/50
+separator 0, question 42/50
+separator 0, question 43/50
+separator 0, question 44/50
+separator 0, question 45/50
+separator 0, question 46/50
+separator 0, question 47/50
+separator 0, question 48/50
+separator 0, question 49/50
+separator 0, question 50/50
+separator 16, question 1/50
+separator 16, question 2/50
+separator 16, question 3/50
+separator 16, question 4/50
+separator 16, question 5/50
+separator 16, question 6/50
+separator 16, question 7/50
+separator 16, question 8/50
+separator 16, question 9/50
+separator 16, question 10/50
+separator 16, question 11/50
+separator 16, question 12/50
+separator 16, question 13/50
+separator 16, question 14/50
+separator 16, question 15/50
+separator 16, question 16/50
+separator 16, question 17/50
+separator 16, question 18/50
+separator 16, question 19/50
+separator 16, question 20/50
+separator 16, question 21/50
+separator 16, question 22/50
+separator 16, question 23/50
+separator 16, question 24/50
+separator 16, question 25/50
+separator 16, question 26/50
+separator 16, question 27/50
+separator 16, question 28/50
+separator 16, question 29/50
+separator 16, question 30/50
+separator 16, question 31/50
+separator 16, question 32/50
+separator 16, question 33/50
+separator 16, question 34/50
+separator 16, question 35/50
+separator 16, question 36/50
+separator 16, question 37/50
+separator 16, question 38/50
+separator 16, question 39/50
+separator 16, question 40/50
+separator 16, question 41/50
+separator 16, question 42/50
+separator 16, question 43/50
+separator 16, question 44/50
+separator 16, question 45/50
+separator 16, question 46/50
+separator 16, question 47/50
+separator 16, question 48/50
+separator 16, question 49/50
+separator 16, question 50/50
+separator 64, question 1/50
+separator 64, question 2/50
+separator 64, question 3/50
+separator 64, question 4/50
+separator 64, question 5/50
+separator 64, question 6/50
+separator 64, question 7/50
+separator 64, question 8/50
+separator 64, question 9/50
+separator 64, question 10/50
+separator 64, question 11/50
+separator 64, question 12/50
+separator 64, question 13/50
+separator 64, question 14/50
+separator 64, question 15/50
+separator 64, question 16/50
+separator 64, question 17/50
+separator 64, question 18/50
+separator 64, question 19/50
+separator 64, question 20/50
+separator 64, question 21/50
+separator 64, question 22/50
+separator 64, question 23/50
+separator 64, question 24/50
+separator 64, question 25/50
+separator 64, question 26/50
+separator 64, question 27/50
+separator 64, question 28/50
+separator 64, question 29/50
+separator 64, question 30/50
+separator 64, question 31/50
+separator 64, question 32/50
+separator 64, question 33/50
+separator 64, question 34/50
+separator 64, question 35/50
+separator 64, question 36/50
+separator 64, question 37/50
+separator 64, question 38/50
+separator 64, question 39/50
+separator 64, question 40/50
+separator 64, question 41/50
+separator 64, question 42/50
+separator 64, question 43/50
+separator 64, question 44/50
+separator 64, question 45/50
+separator 64, question 46/50
+separator 64, question 47/50
+separator 64, question 48/50
+separator 64, question 49/50
+separator 64, question 50/50
+separator 256, question 1/50
+separator 256, question 2/50
+separator 256, question 3/50
+separator 256, question 4/50
+separator 256, question 5/50
+separator 256, question 6/50
+separator 256, question 7/50
+separator 256, question 8/50
+separator 256, question 9/50
+separator 256, question 10/50
+separator 256, question 11/50
+separator 256, question 12/50
+separator 256, question 13/50
+separator 256, question 14/50
+separator 256, question 15/50
+separator 256, question 16/50
+separator 256, question 17/50
+separator 256, question 18/50
+separator 256, question 19/50
+separator 256, question 20/50
+separator 256, question 21/50
+separator 256, question 22/50
+separator 256, question 23/50
+separator 256, question 24/50
+separator 256, question 25/50
+separator 256, question 26/50
+separator 256, question 27/50
+separator 256, question 28/50
+separator 256, question 29/50
+separator 256, question 30/50
+separator 256, question 31/50
+separator 256, question 32/50
+separator 256, question 33/50
+separator 256, question 34/50
+separator 256, question 35/50
+separator 256, question 36/50
+separator 256, question 37/50
+separator 256, question 38/50
+separator 256, question 39/50
+separator 256, question 40/50
+separator 256, question 41/50
+separator 256, question 42/50
+separator 256, question 43/50
+separator 256, question 44/50
+separator 256, question 45/50
+separator 256, question 46/50
+separator 256, question 47/50
+separator 256, question 48/50
+separator 256, question 49/50
+separator 256, question 50/50
+[
+  {
+    "separator_tokens": 0,
+    "memory_source": "state_only",
+    "mean_kl": 0.08074136434995127,
+    "top1_agreement": 0.96
+  },
+  {
+    "separator_tokens": 0,
+    "memory_source": "question_conditioned",
+    "mean_kl": 0.007359043229007984,
+    "top1_agreement": 0.98
+  },
+  {
+    "separator_tokens": 16,
+    "memory_source": "state_only",
+    "mean_kl": 0.0914615454922541,
+    "top1_agreement": 0.96
+  },
+  {
+    "separator_tokens": 16,
+    "memory_source": "question_conditioned",
+    "mean_kl": 0.0015713293206336934,
+    "top1_agreement": 0.98
+  },
+  {
+    "separator_tokens": 64,
+    "memory_source": "state_only",
+    "mean_kl": 0.09116440325656189,
+    "top1_agreement": 0.98
+  },
+  {
+    "separator_tokens": 64,
+    "memory_source": "question_conditioned",
+    "mean_kl": 0.0010367690101312085,
+    "top1_agreement": 1.0
+  },
+  {
+    "separator_tokens": 256,
+    "memory_source": "state_only",
+    "mean_kl": 0.07916513479342789,
+    "top1_agreement": 0.98
+  },
+  {
+    "separator_tokens": 256,
+    "memory_source": "question_conditioned",
+    "mean_kl": 0.00013954308757954136,
+    "top1_agreement": 1.0
+  }
+]
+exit=0

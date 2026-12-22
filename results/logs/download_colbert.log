@@ -1,0 +1,2 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+path=/Users/kahn/.cache/huggingface/hub/models--LiquidAI--LFM2-ColBERT-350M/snapshots/9d727d7964d3e4fd093a0f01c7287ae814264e31

@@ -1,0 +1,7 @@
+Converting SentenceTransformer model LiquidAI/LFM2-ColBERT-350M to MultiVectorEncoder.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5969.39it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 284/424 [00:00<00:00, 2839.32it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 3869.11it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (994 > 511). Running this sequence through the model will result in indexing errors
+/opt/homebrew/Cellar/python@3.11/3.11.14/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

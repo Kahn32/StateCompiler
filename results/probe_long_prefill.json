@@ -1,0 +1,7 @@
+{
+  "history_id": "longmemeval:2318644b",
+  "state_tokens": 104959,
+  "device": "mps",
+  "status": "failed",
+  "error": "OutOfMemoryError: MPS command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory). This error may have been asynchronously reported, so the stack trace below might be incorrect."
+}

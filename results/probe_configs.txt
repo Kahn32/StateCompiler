@@ -1,0 +1,120 @@
+=== LiquidAI/LFM3-1.7B @ f382538cba9c99c6706a608e91c567c7b530b751 ===
+text attention source = modeling_lfm3.py:452 (static inspection)
+model_type = lfm3
+text model_type = lfm3
+architectures = ["Lfm3ForCausalLM"]
+auto_map = {"AutoConfig": "configuration_lfm3.Lfm3Config", "AutoModel": "modeling_lfm3.Lfm3Model", "AutoModelForCausalLM": "modeling_lfm3.Lfm3ForCausalLM"}
+num_hidden_layers = 24
+num_attention_heads = 16
+num_key_value_heads = 4
+head_dim = 128
+sliding_window = 256
+conv_L_cache = 7
+max_position_embeddings = 262144
+rope_parameters = {"full_attention": {"partial_rotary_factor": 0.5, "rope_theta": 1000000.0, "rope_type": "default"}, "sliding_attention": {"rope_theta": 10000, "rope_type": "default"}}
+layer counts = {"conv": 13, "full_attention": 6, "sliding_attention": 5}
+layer index  layer type          text attention class
+          0  conv                -
+          1  conv                -
+          2  full_attention      Lfm3Attention
+          3  conv                -
+          4  sliding_attention   Lfm3Attention
+          5  conv                -
+          6  full_attention      Lfm3Attention
+          7  conv                -
+          8  sliding_attention   Lfm3Attention
+          9  conv                -
+         10  full_attention      Lfm3Attention
+         11  conv                -
+         12  sliding_attention   Lfm3Attention
+         13  conv                -
+         14  full_attention      Lfm3Attention
+         15  conv                -
+         16  sliding_attention   Lfm3Attention
+         17  conv                -
+         18  full_attention      Lfm3Attention
+         19  conv                -
+         20  sliding_attention   Lfm3Attention
+         21  conv                -
+         22  full_attention      Lfm3Attention
+         23  conv                -
+=== LiquidAI/LFM3-VL-2B @ 2c4698d322e04fd09df81e41d9a21dbe88b438ea ===
+text attention source = modeling_lfm3.py:452 (static inspection)
+model_type = lfm3_vl
+text model_type = lfm3
+architectures = ["Lfm3VlForConditionalGeneration"]
+auto_map = {"AutoConfig": "configuration_lfm3_vl.Lfm3VlConfig", "AutoModel": "modeling_lfm3_vl.Lfm3VlModel", "AutoModelForImageTextToText": "modeling_lfm3_vl.Lfm3VlForConditionalGeneration"}
+num_hidden_layers = 24
+num_attention_heads = 16
+num_key_value_heads = 4
+head_dim = 128
+sliding_window = 256
+conv_L_cache = 7
+max_position_embeddings = 128000
+rope_parameters = {"full_attention": {"partial_rotary_factor": 0.5, "rope_theta": 1000000.0, "rope_type": "default"}, "sliding_attention": {"rope_theta": 10000, "rope_type": "default"}}
+layer counts = {"conv": 13, "full_attention": 6, "sliding_attention": 5}
+layer index  layer type          text attention class
+          0  conv                -
+          1  conv                -
+          2  full_attention      Lfm3Attention
+          3  conv                -
+          4  sliding_attention   Lfm3Attention
+          5  conv                -
+          6  full_attention      Lfm3Attention
+          7  conv                -
+          8  sliding_attention   Lfm3Attention
+          9  conv                -
+         10  full_attention      Lfm3Attention
+         11  conv                -
+         12  sliding_attention   Lfm3Attention
+         13  conv                -
+         14  full_attention      Lfm3Attention
+         15  conv                -
+         16  sliding_attention   Lfm3Attention
+         17  conv                -
+         18  full_attention      Lfm3Attention
+         19  conv                -
+         20  sliding_attention   Lfm3Attention
+         21  conv                -
+         22  full_attention      Lfm3Attention
+         23  conv                -
+=== LiquidAI/d1-2B @ 8d1a2371d74692795ed438fef5c425f2978c80f0 ===
+text attention source = modeling_lfm3.py:452 (static inspection)
+model_type = lfm3_vl
+text model_type = lfm3
+architectures = ["D1Model"]
+auto_map = {"AutoConfig": "native_lfm3_vl.Lfm3VlConfig", "AutoModel": "modeling_d1_lfm3_vl.D1Model"}
+num_hidden_layers = 24
+num_attention_heads = 16
+num_key_value_heads = 4
+head_dim = 128
+sliding_window = 256
+conv_L_cache = 7
+max_position_embeddings = 128000
+rope_parameters = {"full_attention": {"partial_rotary_factor": 0.5, "rope_theta": 1000000.0, "rope_type": "default"}, "sliding_attention": {"rope_theta": 10000, "rope_type": "default"}}
+layer counts = {"conv": 13, "full_attention": 6, "sliding_attention": 5}
+layer index  layer type          text attention class
+          0  conv                -
+          1  conv                -
+          2  full_attention      Lfm3Attention
+          3  conv                -
+          4  sliding_attention   Lfm3Attention
+          5  conv                -
+          6  full_attention      Lfm3Attention
+          7  conv                -
+          8  sliding_attention   Lfm3Attention
+          9  conv                -
+         10  full_attention      Lfm3Attention
+         11  conv                -
+         12  sliding_attention   Lfm3Attention
+         13  conv                -
+         14  full_attention      Lfm3Attention
+         15  conv                -
+         16  sliding_attention   Lfm3Attention
+         17  conv                -
+         18  full_attention      Lfm3Attention
+         19  conv                -
+         20  sliding_attention   Lfm3Attention
+         21  conv                -
+         22  full_attention      Lfm3Attention
+         23  conv                -

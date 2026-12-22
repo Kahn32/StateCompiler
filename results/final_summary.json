@@ -1,0 +1,111 @@
+{
+  "B1_full": {
+    "histories": [
+      "locomo:conv-26",
+      "locomo:conv-30"
+    ],
+    "n": 232,
+    "accuracy": 0.9267241379310345,
+    "ci95": [
+      0.8922413793103449,
+      0.9568965517241379
+    ],
+    "ece15": 0.07057968927676586,
+    "brier": 0.11842989600299056,
+    "accuracy_unflagged": 0.9406392694063926,
+    "mean_batch_seconds": 69.12387729373178,
+    "batch_note": "seconds per call; one call scores a batch of questions",
+    "estimated_global_kv_bytes": 219452080.55172414,
+    "retrieval_index_bytes": 0.0
+  },
+  "B3_k3": {
+    "histories": [
+      "locomo:conv-26",
+      "locomo:conv-30"
+    ],
+    "n": 232,
+    "accuracy": 0.9181034482758621,
+    "ci95": [
+      0.8793103448275862,
+      0.9525862068965517
+    ],
+    "ece15": 0.060330345626698825,
+    "brier": 0.1193834256838497,
+    "accuracy_unflagged": 0.9223744292237442,
+    "mean_batch_seconds": 9.38004694739965,
+    "batch_note": "seconds per call; one call scores a batch of questions",
+    "estimated_global_kv_bytes": 37177132.137931034,
+    "retrieval_index_bytes": 7452974.344827586
+  },
+  "B3_k5": {
+    "histories": [
+      "locomo:conv-26",
+      "locomo:conv-30"
+    ],
+    "n": 209,
+    "accuracy": 0.9282296650717703,
+    "ci95": [
+      0.8899521531100478,
+      0.9570574162679419
+    ],
+    "ece15": 0.05751082708536708,
+    "brier": 0.1223339445607864,
+    "accuracy_unflagged": 0.9438775510204082,
+    "mean_batch_seconds": 19.416158163291318,
+    "batch_note": "seconds per call; one call scores a batch of questions",
+    "estimated_global_kv_bytes": 62746055.655502394,
+    "retrieval_index_bytes": 7582318.239234449
+  },
+  "Z_p1024 (lr 0.01)": {
+    "histories": [
+      "locomo:conv-26",
+      "locomo:conv-30"
+    ],
+    "n": 232,
+    "accuracy": 0.5646551724137931,
+    "ci95": [
+      0.5,
+      0.6293103448275862
+    ],
+    "ece15": 0.061033817174506975,
+    "brier": 0.5301922387384067,
+    "accuracy_unflagged": 0.5662100456621004,
+    "mean_batch_seconds": 0.8449858634134028,
+    "batch_note": "seconds per call; one call scores a batch of questions",
+    "estimated_global_kv_bytes": 12582912.0,
+    "retrieval_index_bytes": 0.0
+  },
+  "Z_p1024 (lr 0.003, conv-26 only)": {
+    "histories": [
+      "locomo:conv-26"
+    ],
+    "n": 151,
+    "accuracy": 0.5695364238410596,
+    "ci95": [
+      0.4900662251655629,
+      0.6490066225165563
+    ],
+    "ece15": 0.07620131583954437,
+    "brier": 0.5013435779181238,
+    "accuracy_unflagged": 0.5971223021582733,
+    "mean_batch_seconds": 0.5476376878907935,
+    "batch_note": "seconds per call; one call scores a batch of questions",
+    "estimated_global_kv_bytes": 12582912.0,
+    "retrieval_index_bytes": 0.0
+  },
+  "No history (control)": {
+    "histories": [
+      "locomo:conv-26",
+      "locomo:conv-30"
+    ],
+    "n": 232,
+    "accuracy": 0.4956896551724138,
+    "ci95": [
+      0.43103448275862066,
+      0.5603448275862069
+    ],
+    "ece15": 0.06734381145286976,
+    "brier": 0.5663576754659718,
+    "accuracy_unflagged": 0.502283105022831
+  }
+}

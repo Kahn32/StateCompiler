@@ -1,0 +1,10 @@
+{
+  "figures": {},
+  "pending": [
+    "layer_ablation",
+    "living_retention",
+    "accuracy_vs_memory",
+    "reliability",
+    "accuracy_vs_single_question_mac_time"
+  ]
+}

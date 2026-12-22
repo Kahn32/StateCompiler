@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 8453.08it/s]
+Error: command buffer exited with error status.
+	The Metal Performance Shaders operations encoded on it may not have completed.
+	Error: 
+	(null)
+	Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory)
+	<AGXG16GFamilyCommandBuffer: 0x785f175880>
+    label = <none> 
+    device = <AGXG16GDevice: 0x784ac68000>
+        name = Apple M4 
+    commandQueue = <AGXG16GFamilyCommandQueue: 0x7858804000>
+        label = <none> 
+        device = <AGXG16GDevice: 0x784ac68000>
+            name = Apple M4 
+    retainedReferences = 1
+{
+  "history_id": "longmemeval:2318644b",
+  "state_tokens": 104959,
+  "device": "mps",
+  "status": "failed",
+  "error": "OutOfMemoryError: MPS command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory). This error may have been asynchronously reported, so the stack trace below might be incorrect."
+}

@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "model": "LiquidAI/LFM2-ColBERT-350M",
+  "query_shape": [
+    32,
+    128
+  ],
+  "document_shapes": [
+    [
+      5,
+      128
+    ],
+    [
+      8,
+      128
+    ]
+  ],
+  "score_shape": [
+    1,
+    2
+  ],
+  "scores": [
+    [
+      31.185504913330078,
+      31.04599952697754
+    ]
+  ],
+  "class": "sentence_transformers.multi_vector_encoder.model.MultiVectorEncoder",
+  "encode_query_signature": "(inputs: 'Sequence[SingleInput] | SingleInput', prompt_name: 'str | None' = None, prompt: 'str | None' = None, batch_size: 'int' = 32, show_progress_bar: 'bool | None' = None, output_value: \"Literal['token_embeddings'] | None\" = 'token_embeddings', convert_to_numpy: 'bool' = False, device: 'str | torch.device | list[str | torch.device] | None' = None, normalize_embeddings: 'bool' = False, token_pooling: 'BaseTokenPooling | None' = None, truncate_dim: 'int | None' = None, pool: \"dict[Literal['input', 'output', 'processes'], Any] | None\" = None, chunk_size: 'int | None' = None, **kwargs: 'Any') -> 'list[Tensor] | list[np.ndarray] | Tensor | np.ndarray | list[dict[str, Tensor]] | dict[str, Tensor]'",
+  "encode_document_signature": "(inputs: 'Sequence[SingleInput] | SingleInput', prompt_name: 'str | None' = None, prompt: 'str | None' = None, batch_size: 'int' = 32, show_progress_bar: 'bool | None' = None, output_value: \"Literal['token_embeddings'] | None\" = 'token_embeddings', convert_to_numpy: 'bool' = False, device: 'str | torch.device | list[str | torch.device] | None' = None, normalize_embeddings: 'bool' = False, token_pooling: 'BaseTokenPooling | None' = None, truncate_dim: 'int | None' = None, pool: \"dict[Literal['input', 'output', 'processes'], Any] | None\" = None, chunk_size: 'int | None' = None, **kwargs: 'Any') -> 'list[Tensor] | list[np.ndarray] | Tensor | np.ndarray | list[dict[str, Tensor]] | dict[str, Tensor]'",
+  "tokenizer_class": "TokenizersBackend"
+}

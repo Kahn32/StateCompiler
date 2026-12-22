@@ -1,0 +1,9 @@
+separator_tokens,memory_source,mean_kl,top1_agreement
+0,state_only,0.08074136434995127,0.96
+0,question_conditioned,0.007359043229007984,0.98
+16,state_only,0.0914615454922541,0.96
+16,question_conditioned,0.0015713293206336934,0.98
+64,state_only,0.09116440325656189,0.98
+64,question_conditioned,0.0010367690101312085,1.0
+256,state_only,0.07916513479342789,0.98
+256,question_conditioned,0.00013954308757954136,1.0

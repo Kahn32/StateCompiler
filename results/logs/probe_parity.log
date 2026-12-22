@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 9492.62it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "history": "locomo:conv-26",
+  "session": "session_1",
+  "state_tokens_with_questions": 824,
+  "device": "mps",
+  "revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+  "packed_seconds": 1.7622920840003644,
+  "max_abs_official_vs_adapter_post": 0.0,
+  "max_abs_differentiable_vs_inference_pre": 1.0301094000020328e-07,
+  "max_abs_alone_vs_packed_post": 0.14286858082573628,
+  "per_question_alone_vs_packed_post": [
+    4.1938249294770635e-05,
+    0.0212316532631881,
+    0.14286858082573628,
+    0.0005296043211721344,
+    0.00014142553376439437,
+    0.0011506725169390213
+  ],
+  "argmax_agree_alone_vs_packed": "6/6",
+  "packed_choices": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+  ],
+  "packed_confidence": [
+    0.9994166805744115,
+    0.9638256799755855,
+    0.73639138314444,
+    0.9925038490715483,
+    0.9994761097754828,
+    0.9933259606693156
+  ]
+}

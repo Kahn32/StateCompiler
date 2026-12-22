@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "python": "3.11.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "error": "No module named 'torch'",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/kahn/Documents/Codex/2026-12-03/new-chat-2/statecompiler/probes/probe_d1.py\", line 60, in main\n    import torch\nModuleNotFoundError: No module named 'torch'\n"
+}

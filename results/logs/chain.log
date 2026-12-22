@@ -1,0 +1,6 @@
+compile conv-26 exit 0
+eval conv-26 exit 0
+compile conv-30 exit 0
+eval conv-30 exit 0
+baselines exit 143
+CHAIN_DONE

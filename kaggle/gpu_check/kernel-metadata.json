@@ -1,0 +1,13 @@
+{
+  "id": "kahnshah/statecompiler-gpu-check",
+  "title": "statecompiler gpu check",
+  "code_file": "gpu_check.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": []
+}

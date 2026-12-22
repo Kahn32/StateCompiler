@@ -1,0 +1,108 @@
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights:  61%|██████    | 257/424 [00:00<00:00, 2555.79it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 2652.31it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/kaggle/working/sc/scripts/run_baselines.py", line 49, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/sc/scripts/run_baselines.py", line 44, in main
+    run_baselines(histories, choices, reader, args.output_dir, methods=args.methods,
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  retriever=resolved, colbert=colbert, generator=generator, batch_size=args.batch_size)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/sc/src/statecompiler/baselines/run.py", line 101, in run_baselines
+    answers, measured = measure(lambda: reader.answer_choice(state, questions), device)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/sc/src/statecompiler/measure/runtime.py", line 38, in measure_call
+    result = call()
+  File "/kaggle/working/sc/src/statecompiler/baselines/run.py", line 101, in <lambda>
+    answers, measured = measure(lambda: reader.answer_choice(state, questions), device)
+                                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/sc/src/statecompiler/models/d1_api.py", line 167, in answer_choice
+    done = self.engine.run([(state_text, typed, [])])
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/runner.py", line 323, in run
+    return self._padded(requests, set_size)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/runner.py", line 217, in _padded
+    logz, positions = self._slot_logits(seqs, batch, slots, pointer)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/sc/src/statecompiler/models/d1_api.py", line 158, in slot_logits
+    result = original_slots(seqs, batch, slots, pointer)
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/runner.py", line 360, in _slot_logits
+    rows = slot_logits(self.model, ids, mask, torch.tensor([s[3] for s in slots]), state, question,
+                       torch.tensor([s[0] for s in slots]), pointer=pointer, **self._on_device(media))
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/slots.py", line 54, in slot_logits
+    out = text_backbone(model)(input_ids=ids, attention_mask=mask, use_cache=False, **vision)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/modeling_lfm3_vl.py", line 734, in forward
+    outputs = self.language_model(
+        attention_mask=attention_mask,
+    ...<4 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1885, in _call_impl
+    return inner()
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1833, in inner
+    result = forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py", line 287, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/modeling_lfm3.py", line 750, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py", line 110, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/modeling_lfm3.py", line 474, in forward
+    hidden_states, _ = self.self_attn(
+                       ~~~~~~~~~~~~~~^
+        hidden_states=self.operator_norm(hidden_states),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/modeling_lfm3.py", line 259, in forward
+    attn_output, attn_weights = attention_interface(
+                                ~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<7 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/attention.py", line 282, in d1_attention
+    return attention_mask.attend(q, k, v, scaling, sliding_window).transpose(1, 2), None
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.cache/huggingface/modules/transformers_modules/LiquidAI/d1_hyphen_2B/8d1a2371d74692795ed438fef5c425f2978c80f0/attention.py", line 233, in attend
+    return torch.cat([F.scaled_dot_product_attention(q[:, :, s:s + CHUNK], k, v, scale=scale, enable_gqa=True,
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                     attn_mask=self.rows(s, min(CHUNK, t - s), q.device))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 8.02 GiB. GPU 0 has a total capacity of 14.56 GiB of which 7.72 GiB is free. Including non-PyTorch memory, this process has 6.84 GiB memory in use. Of the allocated memory 5.65 GiB is allocated by PyTorch, and 1.06 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

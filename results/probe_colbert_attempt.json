@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "model": "LiquidAI/LFM2-ColBERT-350M",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/kahn/Documents/Codex/2026-12-03/new-chat-2/statecompiler/probes/probe_colbert.py\", line 19, in main\n    model = load_colbert()\n            ^^^^^^^^^^^^^^\n  File \"/Users/kahn/Documents/Codex/2026-12-03/new-chat-2/statecompiler/src/statecompiler/baselines/retrieval.py\", line 75, in load_colbert\n    from sentence_transformers import MultiVectorEncoder\nModuleNotFoundError: No module named 'sentence_transformers'\n"
+}
