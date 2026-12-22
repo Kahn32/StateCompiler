@@ -38,4 +38,5 @@ def load_memory(path: Path, device, dtype):
     tensors = load_file(str(path), device='cpu')
     indices = {int(name.split('.')[1]) for name in tensors if name.startswith('keys.')}
     memory = GlobalMemory({index: (tensors[f'keys.{index}'], tensors[f'values.{index}']) for index in indices})
+    memory.position_offset = int(metadata.get('position_offset', memory.slots))
     return memory.to(device=device, dtype=dtype)

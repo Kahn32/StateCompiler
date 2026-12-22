@@ -1,0 +1,5 @@
+conv-26-strided-all19286 compile exit 0
+conv-26-strided-all19286 eval exit 0
+conv-26-strided-all4096 compile exit 0
+conv-26-strided-all4096 eval exit 0
+SANITY_DONE

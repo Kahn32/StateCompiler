@@ -11868,3 +11868,741 @@ Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.
   "artifact_tensor_bytes": 3145728
 }
 ```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-26 --slots 1024 --steps 0 --batch-size 8 --learning-rate 0.001 --patience 5 --init captured_strided --device mps --output-dir results/compile/conv-26-strided-s0`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-26",
+  "identity": {
+    "history_id": "locomo:conv-26",
+    "sessions": "9c54d6202e8c5f5779e9b1186132477c839ffd8c246fb7145aaf1522437d4d4f",
+    "train_records": "e894c62657150dad1b48049726694659ceb424cd7081e32d3f3090ba952598e4",
+    "validation_records": "5e3ba4fcbee581c713d03257394a2b1962b2e3b1ccb920a9f3158231b115517c",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 0,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 5
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 0,
+  "best_step": 0,
+  "validation_kl": 0.6431133680873447,
+  "train_questions": 161,
+  "validation_questions": 18,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 19286,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 19286,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 19286,
+  "compile_seconds": 29.285115750011755,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 0.4880852625001959,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-26 --slots 1024 --steps 0 --batch-size 8 --learning-rate 0.001 --patience 5 --init captured_chunks --device mps --output-dir results/compile/conv-26-chunks-s0`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-26",
+  "identity": {
+    "history_id": "locomo:conv-26",
+    "sessions": "9c54d6202e8c5f5779e9b1186132477c839ffd8c246fb7145aaf1522437d4d4f",
+    "train_records": "e894c62657150dad1b48049726694659ceb424cd7081e32d3f3090ba952598e4",
+    "validation_records": "5e3ba4fcbee581c713d03257394a2b1962b2e3b1ccb920a9f3158231b115517c",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 0,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_chunks",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 5
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 0,
+  "best_step": 0,
+  "validation_kl": 0.7117776870727539,
+  "train_questions": 161,
+  "validation_questions": 18,
+  "initialization": {
+    "kind": "captured_chunks",
+    "source_token_count": 19286,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 19286,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 19286,
+  "compile_seconds": 29.6896239159978,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 0.49482706526663,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-30 --slots 1024 --steps 0 --batch-size 8 --learning-rate 0.001 --patience 5 --init captured_strided --device mps --output-dir results/compile/conv-30-strided-s0`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-30",
+  "identity": {
+    "history_id": "locomo:conv-30",
+    "sessions": "b0d21a70d6044e44ff9b6b4d9ecbb008c2fa09d842af2c4a54114c1bcf962bb7",
+    "train_records": "af54685e5b988f2f67c3f1d522bbe3b51ea9d8aa2b0be669655b3a27021505d2",
+    "validation_records": "f0dd19c24eb61aa96a70434811c23b5843cc612a2bc0c4c31b3d605946301580",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 0,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 5
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 0,
+  "best_step": 0,
+  "validation_kl": 0.8374406239565682,
+  "train_questions": 148,
+  "validation_questions": 17,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 15219,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 15219,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 15219,
+  "compile_seconds": 22.399226375011494,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 0.3733204395835249,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-30 --slots 1024 --steps 0 --batch-size 8 --learning-rate 0.001 --patience 5 --init captured_chunks --device mps --output-dir results/compile/conv-30-chunks-s0`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-30",
+  "identity": {
+    "history_id": "locomo:conv-30",
+    "sessions": "b0d21a70d6044e44ff9b6b4d9ecbb008c2fa09d842af2c4a54114c1bcf962bb7",
+    "train_records": "af54685e5b988f2f67c3f1d522bbe3b51ea9d8aa2b0be669655b3a27021505d2",
+    "validation_records": "f0dd19c24eb61aa96a70434811c23b5843cc612a2bc0c4c31b3d605946301580",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 0,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_chunks",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 5
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 0,
+  "best_step": 0,
+  "validation_kl": 0.7165542981203865,
+  "train_questions": 148,
+  "validation_questions": 17,
+  "initialization": {
+    "kind": "captured_chunks",
+    "source_token_count": 15219,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 15219,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 15219,
+  "compile_seconds": 22.790202209027484,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 0.3798367034837914,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-26 --slots 1024 --steps 100 --batch-size 8 --learning-rate 0.001 --patience 5 --init captured_strided --device mps --output-dir results/compile/conv-26-strided-ft`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-26",
+  "identity": {
+    "history_id": "locomo:conv-26",
+    "sessions": "9c54d6202e8c5f5779e9b1186132477c839ffd8c246fb7145aaf1522437d4d4f",
+    "train_records": "e894c62657150dad1b48049726694659ceb424cd7081e32d3f3090ba952598e4",
+    "validation_records": "5e3ba4fcbee581c713d03257394a2b1962b2e3b1ccb920a9f3158231b115517c",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 100,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 5
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 100,
+  "best_step": 90,
+  "validation_kl": 0.36658014357089996,
+  "train_questions": 161,
+  "validation_questions": 18,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 19286,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 19286,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 19286,
+  "compile_seconds": 278.5429667090066,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 4.642382778483443,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-30 --slots 1024 --steps 100 --batch-size 8 --learning-rate 0.001 --patience 5 --init captured_strided --device mps --output-dir results/compile/conv-30-strided-ft`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-30",
+  "identity": {
+    "history_id": "locomo:conv-30",
+    "sessions": "b0d21a70d6044e44ff9b6b4d9ecbb008c2fa09d842af2c4a54114c1bcf962bb7",
+    "train_records": "af54685e5b988f2f67c3f1d522bbe3b51ea9d8aa2b0be669655b3a27021505d2",
+    "validation_records": "f0dd19c24eb61aa96a70434811c23b5843cc612a2bc0c4c31b3d605946301580",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 100,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 5
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 100,
+  "best_step": 70,
+  "validation_kl": 0.5612294533673454,
+  "train_questions": 148,
+  "validation_questions": 17,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 15219,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 15219,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 15219,
+  "compile_seconds": 281.81768816598924,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 4.696961469433154,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-26 --slots 19286 --steps 0 --batch-size 4 --init captured_strided --device mps --output-dir results/compile/conv-26-strided-all19286`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-26",
+  "identity": {
+    "history_id": "locomo:conv-26",
+    "sessions": "9c54d6202e8c5f5779e9b1186132477c839ffd8c246fb7145aaf1522437d4d4f",
+    "train_records": "e894c62657150dad1b48049726694659ceb424cd7081e32d3f3090ba952598e4",
+    "validation_records": "5e3ba4fcbee581c713d03257394a2b1962b2e3b1ccb920a9f3158231b115517c",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 19286,
+      "steps": 0,
+      "batch_size": 4,
+      "learning_rate": 0.01,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 10
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 19286,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 0,
+  "best_step": 0,
+  "validation_kl": 0.2225082226925426,
+  "train_questions": 161,
+  "validation_questions": 18,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 19286,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 19286,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 19286,
+  "compile_seconds": 34.66963608301012,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 0.5778272680501686,
+  "runtime_master_memory_bytes": 473972736,
+  "artifact_tensor_bytes": 236986368
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-26 --slots 4096 --steps 0 --batch-size 4 --init captured_strided --device mps --output-dir results/compile/conv-26-strided-all4096`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-26",
+  "identity": {
+    "history_id": "locomo:conv-26",
+    "sessions": "9c54d6202e8c5f5779e9b1186132477c839ffd8c246fb7145aaf1522437d4d4f",
+    "train_records": "e894c62657150dad1b48049726694659ceb424cd7081e32d3f3090ba952598e4",
+    "validation_records": "5e3ba4fcbee581c713d03257394a2b1962b2e3b1ccb920a9f3158231b115517c",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 4096,
+      "steps": 0,
+      "batch_size": 4,
+      "learning_rate": 0.01,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 10
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 4096,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 0,
+  "best_step": 0,
+  "validation_kl": 0.5179895444048775,
+  "train_questions": 161,
+  "validation_questions": 18,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 19286,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 19286,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 19286,
+  "compile_seconds": 30.334116999991238,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 0.5055686166665206,
+  "runtime_master_memory_bytes": 100663296,
+  "artifact_tensor_bytes": 50331648
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-26 --slots 1024 --steps 300 --batch-size 8 --learning-rate 0.001 --patience 10 --init captured_strided --device mps --output-dir results/compile/conv-26-strided-ft300`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-26",
+  "identity": {
+    "history_id": "locomo:conv-26",
+    "sessions": "9c54d6202e8c5f5779e9b1186132477c839ffd8c246fb7145aaf1522437d4d4f",
+    "train_records": "e894c62657150dad1b48049726694659ceb424cd7081e32d3f3090ba952598e4",
+    "validation_records": "5e3ba4fcbee581c713d03257394a2b1962b2e3b1ccb920a9f3158231b115517c",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 300,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 10
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 290,
+  "best_step": 190,
+  "validation_kl": 0.32203156252702075,
+  "train_questions": 161,
+  "validation_questions": 18,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 19286,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 19286,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 19286,
+  "compile_seconds": 722.5906020830153,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 12.043176701383588,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+Compiler run `scripts/compile_memory.py --histories data/cache/histories_locomo.json --training data/self_study/locomo/training_questions.json --history-id locomo:conv-30 --slots 1024 --steps 300 --batch-size 8 --learning-rate 0.001 --patience 10 --init captured_strided --device mps --output-dir results/compile/conv-30-strided-ft300`
+
+```json
+{
+  "schema_version": 1,
+  "status": "complete",
+  "history_id": "locomo:conv-30",
+  "identity": {
+    "history_id": "locomo:conv-30",
+    "sessions": "b0d21a70d6044e44ff9b6b4d9ecbb008c2fa09d842af2c4a54114c1bcf962bb7",
+    "train_records": "af54685e5b988f2f67c3f1d522bbe3b51ea9d8aa2b0be669655b3a27021505d2",
+    "validation_records": "f0dd19c24eb61aa96a70434811c23b5843cc612a2bc0c4c31b3d605946301580",
+    "option_orders": "omitted here; see the run's memory.json",
+    "config": {
+      "slots": 1024,
+      "steps": 300,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "tau": 1.0,
+      "seed": 42,
+      "init": "captured_strided",
+      "layers": null,
+      "validation_every": 10,
+      "patience": 10
+    },
+    "layers": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "reader_revision": "8d1a2371d74692795ed438fef5c425f2978c80f0",
+    "reader_dtype": "torch.bfloat16",
+    "device": "mps:0",
+    "warm_start": null,
+    "auxiliary_objective": null,
+    "version": 1
+  },
+  "slots": 1024,
+  "layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "steps_completed": 300,
+  "best_step": 300,
+  "validation_kl": 0.5158741614397835,
+  "train_questions": 148,
+  "validation_questions": 17,
+  "initialization": {
+    "kind": "captured_strided",
+    "source_token_count": 15219,
+    "source_positions": "omitted here; see the run's memory.json",
+    "source_includes_prompt_markup": true,
+    "position_offset": 15219,
+    "positions_in_capture": "original positions from one full read"
+  },
+  "position_offset": 15219,
+  "compile_seconds": 785.1370841249882,
+  "compile_gpu_minutes": null,
+  "compile_laptop_minutes": 13.085618068749802,
+  "runtime_master_memory_bytes": 25165824,
+  "artifact_tensor_bytes": 12582912
+}
+```
+
+## Captured K/V initialization (Dec 22, 2026)
+
+Idea: start Z from d1's real post-RoPE K/V of one full read of the history,
+keeping 1,024 positions at their original RoPE positions (questions are
+shifted to start after the source length), not from random or re-encoded
+chunks. Scripts: `results/run_captured.sh`, `run_captured_sanity.sh`,
+`run_captured_long.sh`. LoCoMo conv-26 (151 q) + conv-30 (81 q), 232 total,
+95% CIs from 2,000 bootstrap samples over questions.
+
+| Memory | Steps | conv-26 | conv-30 | All 232 (95% CI) |
+| --- | --- | --- | --- | --- |
+| Old init (re-encoded chunks), lr 0.01 | best 20 / 80 | 0.583 | 0.531 | 0.565 (0.500-0.629) |
+| Captured, evenly spaced, no training | 0 | 0.563 | 0.568 | 0.565 (0.500-0.625) |
+| Captured, 16 chunks of 64, no training | 0 | 0.543 | 0.568 | 0.552 (0.487-0.616) |
+| Captured, evenly spaced, lr 0.001 | 100 max (best 90 / 70) | 0.642 | 0.617 | 0.634 (0.569-0.694) |
+| Captured, evenly spaced, lr 0.001 | 300 max (best 190 / 300) | - | - | 0.591 (0.530-0.655) |
+
+Slot-count check on conv-26, captured, evenly spaced, no training:
+1,024 slots 0.563, 4,096 slots 0.669, all 19,286 slots 0.868 (B1 full read
+on the same 151 questions: 0.907). The full capture recovering ~96% of B1
+confirms the injection and position handling; the loss is from keeping
+5% of positions.
+
+Caveat: the 100-step and 300-step runs were both planned, but 100 steps was
+only picked as the better one after looking at eval accuracy. Validation
+KL on the practice questions kept improving in the 300-step run while eval
+accuracy dropped, so practice-question KL is not a reliable stopping signal.

@@ -1,0 +1,14 @@
+conv-26-strided-s0 compile exit 0
+conv-26-strided-s0 eval exit 0
+conv-26-chunks-s0 compile exit 0
+conv-26-chunks-s0 eval exit 0
+conv-30-strided-s0 compile exit 0
+conv-30-strided-s0 eval exit 0
+conv-30-chunks-s0 compile exit 0
+conv-30-chunks-s0 eval exit 0
+STEP0_DONE
+conv-26-strided-ft compile exit 0
+conv-26-strided-ft eval exit 0
+conv-30-strided-ft compile exit 0
+conv-30-strided-ft eval exit 0
+CAPTURED_DONE

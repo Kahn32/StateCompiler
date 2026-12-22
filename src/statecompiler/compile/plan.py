@@ -7,6 +7,9 @@ from statecompiler.data.choices import normalized
 from statecompiler.models.d1_api import ChoiceQuestion, distribution
 
 
+INITS = ('tokens', 'random', 'captured_strided', 'captured_chunks')
+
+
 @dataclass(frozen=True)
 class TrainConfig:
     slots: int = 1024
@@ -21,10 +24,10 @@ class TrainConfig:
     patience: int = 10
 
     def validate(self):
-        if min(self.slots, self.steps, self.batch_size, self.validation_every, self.patience) < 1:
+        if self.steps < 0 or min(self.slots, self.batch_size, self.validation_every, self.patience) < 1:
             raise ValueError('Slot count, steps, batch size, and validation controls must be positive')
-        if self.init not in ('tokens', 'random'):
-            raise ValueError('Initialization must be tokens or random')
+        if self.init not in INITS:
+            raise ValueError(f'Initialization must be one of {INITS}')
         if not math.isfinite(self.tau) or self.tau <= 0 or not math.isfinite(self.learning_rate) or self.learning_rate <= 0:
             raise ValueError('Temperature and learning rate must be finite and positive')
         if self.layers is not None and (not self.layers or len(set(self.layers)) != len(self.layers)):
@@ -119,3 +122,12 @@ def replay_pool(new_records, old_records, seed=42, fraction=0.2):
     count = min(len(old_records), math.ceil(len(new_records) * fraction / (1 - fraction)))
     selected = random.Random(seed).sample(sorted(old_records, key=lambda r: r['id']), count)
     return list(new_records) + selected
+
+
+def strided_positions(length, slots):
+    """Evenly spaced source positions, always including the last token."""
+    if not 1 <= slots <= length:
+        raise ValueError('Strided selection needs 1 <= slots <= source length')
+    if slots == 1:
+        return [length - 1]
+    return sorted({round(i * (length - 1) / (slots - 1)) for i in range(slots)})

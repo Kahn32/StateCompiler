@@ -20,7 +20,7 @@ def main():
     parser.add_argument('--tau', type=float, default=1.)
     parser.add_argument('--learning-rate', type=float, default=0.01)
     parser.add_argument('--patience', type=int, default=10)
-    parser.add_argument('--init', choices=('tokens', 'random'), default='tokens')
+    parser.add_argument('--init', choices=('tokens', 'random', 'captured_strided', 'captured_chunks'), default='tokens')
     parser.add_argument('--output-dir', type=Path, default=Path('results/compile_first_locomo'))
     parser.add_argument('--device', choices=('auto', 'cpu', 'mps', 'cuda'), default='auto')
     args = parser.parse_args()

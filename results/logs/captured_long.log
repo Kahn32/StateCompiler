@@ -1,0 +1,5 @@
+conv-26-strided-ft300 compile exit 0
+conv-26-strided-ft300 eval exit 0
+conv-30-strided-ft300 compile exit 0
+conv-30-strided-ft300 eval exit 0
+LONG_DONE

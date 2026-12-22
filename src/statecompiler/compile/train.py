@@ -11,7 +11,7 @@ from statecompiler.data.schema import write_json
 from statecompiler.eval.storage import fingerprint
 
 from .artifacts import save_checkpoint, save_memory
-from .plan import TrainConfig, chunk_positions, split_records, validate_study
+from .plan import TrainConfig, chunk_positions, split_records, strided_positions, validate_study
 
 
 def distillation_loss(student_logits, teacher_probabilities, tau):
@@ -58,6 +58,25 @@ def initialize_memory(adapter, history, config, indices):
         return GlobalMemory(tables), {"kind": "random"}
     prefix, _ = adapter.engine._prefix(history.state_text(), [])
     tokens = adapter.engine.tokenizer.encode(prefix, add_special_tokens=False)
+    if config.init.startswith("captured"):
+        # One real read of the whole history; keep a subset of its post-RoPE K/V
+        # at the original positions (the interface test's state-only replay).
+        n = len(tokens)
+        seq = (0, 0, tokens, n, [-1] * n, [[n - 1]], {})
+        with torch.no_grad(), global_kv(adapter.backbone, capture_length=n) as tables:
+            adapter.engine._slot_logits([seq], [0], [(0, (0, 0), None, n - 1)], None)
+        selected = (strided_positions(n, config.slots) if config.init == "captured_strided"
+                    else chunk_positions(n, config.slots, config.seed))
+        if len(selected) != config.slots:
+            raise RuntimeError("Captured selection returned the wrong slot count")
+        rows = torch.tensor(selected, device=tables[indices[0]][0].device)
+        memory = GlobalMemory({index: (tables[index][0][rows].float(), tables[index][1][rows].float())
+                               for index in indices})
+        memory.position_offset = n
+        del tables
+        return memory, {"kind": config.init, "source_token_count": n, "source_positions": selected,
+                        "source_includes_prompt_markup": True, "position_offset": n,
+                        "positions_in_capture": "original positions from one full read"}
     selected = chunk_positions(len(tokens), config.slots, config.seed)
     ids = [tokens[index] for index in selected]
     seq = (0, 0, ids, len(ids), [-1] * len(ids), [[len(ids) - 1]], {})
@@ -200,6 +219,7 @@ def train_memory(
             }
         )
         initialization = checkpoint["initialization"]
+        memory.position_offset = initialization.get("position_offset", memory.slots)
     elif initial_memory is not None:
         memory = GlobalMemory(
             {
@@ -210,10 +230,13 @@ def train_memory(
                 for index in indices
             }
         )
-        initialization = {"kind": "warm_start"}
+        memory.position_offset = initial_memory.position_offset
+        initialization = {"kind": "warm_start", "position_offset": initial_memory.position_offset}
     else:
         memory, initialization = initialize_memory(adapter, history, config, indices)
+    offset = memory.position_offset
     memory = memory.to(device=device, dtype=torch.float32)
+    memory.position_offset = offset
     reader.model.requires_grad_(False)
     reader.model.gradient_checkpointing_enable(
         gradient_checkpointing_kwargs={"use_reentrant": False}
@@ -384,6 +407,7 @@ def train_memory(
         "train_questions": len(train),
         "validation_questions": len(validation),
         "initialization": initialization,
+        "position_offset": memory.position_offset,
         "compile_seconds": elapsed,
         "compile_gpu_minutes": elapsed / 60 if device.type == "cuda" else None,
         "compile_laptop_minutes": elapsed / 60 if device.type != "cuda" else None,

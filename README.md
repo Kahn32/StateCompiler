@@ -44,14 +44,28 @@ LoCoMo, conv-26 and conv-30, 232 four-option questions:
 | --- | --- | --- |
 | Full history (B1) | 92.7% (89.2-95.7) | ~209 MiB global K/V |
 | Top-3 sessions, Liquid ColBERT (B3) | 91.8% (87.9-95.3) | ~35 MiB + index |
-| Compiled memory, 1024 slots | 56.5% (50.0-62.9) | 12 MiB |
+| Compiled memory, 1024 slots, started from captured K/V | 63.4% (56.9-69.4) | 12 MiB |
+| Compiled memory, 1024 slots, random-chunk start | 56.5% (50.0-62.9) | 12 MiB |
 | No history at all | 49.6% (43.1-56.0) | 0 |
 
-The memory beats guessing from the question by about 7 points and loses to
-everything that reads text. Training overfits within ~20 steps: about 180
-practice questions per history is not enough signal for 6.3M free
-parameters. It is about 40x faster per question than B1 on the Mac, which
-does not matter until accuracy catches up.
+The first version of the memory started from random-ish slots and overfit
+within ~20 steps: about 180 practice questions per history is not much
+signal for 6.3M free parameters. It beat guessing by about 7 points.
+
+The better start: do one real read of the history, take d1's actual K/V in
+the 6 global layers, and keep 1,024 evenly spaced positions at their real
+RoPE positions. Untrained, that alone scores 56.5%, the same as the old
+trained memory. Fine-tuning it for 100 steps gets 63.4%. Training longer
+(300 steps) made it worse, 59.1%, even though loss on the practice
+questions kept going down, so that loss is not a good stopping signal.
+(I picked the 100-step run after seeing both eval scores, so treat 63.4%
+as slightly optimistic.)
+
+How much is lost by keeping fewer positions, conv-26, no training: 1,024
+slots 56.3%, 4,096 slots 66.9%, all 19,286 slots 86.8%, against 90.7% for
+reading the history. So the injection works; compressing 19K positions
+into 1K is where the accuracy goes. Retrieval still wins today. The memory
+is about 40x faster per question than B1 on the Mac.
 
 Other checks: our d1 adapter matches Liquid's `system_one` exactly; the
 differentiable training readout matches inference to 1e-7; calibration (ECE)
@@ -61,7 +75,7 @@ of the memory is no worse than B1.
 
 I had a free laptop and free Kaggle time, not a training budget, so I cut scope:
 
-- Memory training ran on 2 of the 10 LoCoMo conversations, 200 steps each.
+- Memory training ran on 2 of the 10 LoCoMo conversations, at most 300 steps each.
 - LongMemEval-S (about 107K tokens per history) only has the feasibility
   result: the full read does not fit on a 16 GB Mac or a 16 GB T4. Training
   memories for it needs self-study generation for 60 histories, which I did

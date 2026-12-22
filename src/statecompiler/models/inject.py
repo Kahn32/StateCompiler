@@ -44,6 +44,10 @@ class GlobalMemory(nn.Module):
         if len(slots) != 1:
             raise ValueError("All memory layers must have the same slot count")
         self.slots = slots.pop()
+        # RoPE position where the question starts. Trained slots carry no real
+        # position, so the question follows them; captured K/V keeps its source
+        # positions, so the question must start after the source length.
+        self.position_offset = self.slots
 
     @property
     def layer_indices(self) -> set[int]:
@@ -192,6 +196,7 @@ def global_kv(
         )
     captures = {} if capture_length is not None else None
     offset = 0 if memory is None else memory.slots
+    position_shift = 0 if memory is None else memory.position_offset
 
     def positions(module, args, kwargs):
         bound = inspect.signature(module.forward).bind_partial(*args, **kwargs)
@@ -206,7 +211,7 @@ def global_kv(
                 if x is None:
                     x = values.get("inputs_embeds")
                 current = torch.arange(x.shape[1], device=x.device).unsqueeze(0)
-            values["position_ids"] = current + offset
+            values["position_ids"] = current + position_shift
         return bound.args, bound.kwargs
 
     def wrap(original, index):
